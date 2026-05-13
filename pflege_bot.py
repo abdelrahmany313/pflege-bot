@@ -14,8 +14,8 @@ from telegram.ext import (
 # ==============================
 # 🔑 ضع مفاتيحك هنا
 # ==============================
-TELEGRAM_TOKEN = "ضع_توكن_تليجرام_هنا"
-GEMINI_API_KEY = "ضع_جيميني_كي_هنا"
+TELEGRAM_TOKEN = "8824567504:AAFPFs0Uu2D-IaAu4_uwcqIwkLRChAi9Ejk"
+GEMINI_API_KEY = "AIzaSyA2TQn9Dsx48m9s33h0SJkdjpKUd773rMMا"
 # ==============================
 
 logging.basicConfig(level=logging.INFO)
